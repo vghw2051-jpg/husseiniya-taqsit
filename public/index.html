@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسجيل الدخول — جمعية الحسين للتقسيط</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-page">
+
+  <div class="login-card">
+    <div class="login-header">
+      <div class="dome-mark">
+        <svg width="38" height="38" viewBox="0 0 48 48" fill="none">
+          <path d="M24 4c6 4 9 9.5 9 15.5H15C15 13.5 18 8 24 4Z" fill="#C9A227"/>
+          <circle cx="24" cy="6" r="2.4" fill="#C9A227"/>
+          <rect x="12" y="19" width="24" height="4" rx="1.5" fill="#F4E9C9"/>
+          <path d="M14 23h20l2 19H12l2-19Z" fill="#ffffff" fill-opacity=".92"/>
+          <rect x="20" y="32" width="8" height="10" rx="1" fill="#12325C"/>
+        </svg>
+      </div>
+      <h1>جمعية الحسين للتقسيط</h1>
+      <p>نظام إدارة التقسيط والزبائن</p>
+    </div>
+
+    <div class="login-body">
+      <div class="login-error" id="loginError"></div>
+      <form id="loginForm" autocomplete="off">
+        <div class="field">
+          <label for="username">اسم المستخدم</label>
+          <input type="text" id="username" placeholder="أدخل اسم المستخدم" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">كلمة المرور</label>
+          <input type="password" id="password" placeholder="أدخل كلمة المرور" autocomplete="current-password" required>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" id="loginBtn">
+          تسجيل الدخول
+        </button>
+      </form>
+      <p class="login-hint">جميع الحقوق محفوظة &copy; جمعية الحسين للتقسيط</p>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>
